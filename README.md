@@ -7,6 +7,7 @@ Chile
 
 <br/>
 
+<a href="https://jonathanolivares.dev"><img src="https://img.shields.io/badge/jonathanolivares.dev-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/jonathan-olivares-salinas/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/>
